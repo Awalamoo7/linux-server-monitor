@@ -1,0 +1,28 @@
+=====================================
+Server Health Check Report
+Host: server-monitor
+Date: 2026-04-21 00:40:35
+=====================================
+
+--- Disk Usage ---
+2026-04-21 00:40:35 WARNING: / is at 66% (threshold: 10%)
+2026-04-21 00:40:35 WARNING: /boot is at 14% (threshold: 10%)
+
+--- Memory Usage ---
+
+--- CPU Usage ---
+WARNING: CPU Usage 10% is greater than threshold 5%
+
+--- Service Status ---
+
+--- Log Errors ---
+2026-04-21 00:40:36 /var/log/nginx/error.log: 0 error(s) found
+2026-04-21 00:40:36 /var/log/syslog: 8 error(s) found
+--- Most recent errors ---
+2026-04-19T00:51:33.541387+00:00 server-monitor snapd[754]: helpers.go:190: error trying to compare the snap system key: system-key missing on disk
+2026-04-20T00:53:14.383234+01:00 server-monitor systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2026-04-20T00:53:14.383236+01:00 server-monitor systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2026-04-20T22:22:10.610056+01:00 server-monitor systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2026-04-20T22:22:10.610060+01:00 server-monitor systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+
+
